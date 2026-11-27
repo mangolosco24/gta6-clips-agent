@@ -36,3 +36,4 @@ so the same moment is never posted twice.
 | 2026-11-26 | boeshi_gta6_airboat_jump | twitch_936698504 | 4.0-28.0 | Boeshi had to jump onto a moving airboat in GTA 6 | manual 20:00 |
 | 2026-11-26 | brett_gta6_shark_spear_gun | twitch_2894187013 | 5.3-27.6 | @BrettLiftsXP vs TWO sharks in GTA 6 with only a spear gun | manual extra (new channel, owner asked even if average) |
 | 2026-11-26 | brett_gta6_best_driver | twitch_1983418806 | 2.8-25.0 | "I'm the best driver" in GTA 6... @BrettLiftsXP lost it | manual extra (new channel) |
+| 2026-11-27 | boeshi_gta6_haunted_atv | twitch_54893143 | 1.0-27.5 | An empty ATV kept following Boeshi in GTA 6 | manual 17:00 |
