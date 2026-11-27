@@ -175,6 +175,9 @@ Never delete or hide videos on the old channel (campaigns require 30 days live).
   Europe counts as Tier 1 here, so TikTok ($2/1K) is worth posting. Skip girlfriend/"gyat"/strip moments.
   2026-11-26 first try: 4 streams scanned, chat spikes were cutscenes/couple banter, his most clipped
   Twitch moments are strip club; some VODs are age-restricted (cookies do not unlock them). No Short made.
+  Brett posts his own Shorts of his best GTA moments: before choosing, list youtube.com/@BrettLiftsXP/shorts
+  (yt-dlp --flat-playlist) and skip moments he already posted (2026-11-27: running over Nicole in the
+  heist, igT3FYZfppc ~0:29:40 = his "Nicole man" Short).
 - Diego Loveless: campaign ENDED 2026-11-26 (active false). Never clip him unless the owner says a new one opened.
 - Dom (dasgasd3m) streams on Kick: use only Kick clips in the GTA VI category from 2026-11-18
   onwards (clips.py filters them). Never Instagram for Dom.
