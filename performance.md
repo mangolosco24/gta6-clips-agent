@@ -33,7 +33,18 @@ TikTok @clip6_gtavi: Dom gas 1,100 | Bobby sunglasses 851 | Dylan respray 613 | 
 3,729 views in 48 h, 8.7 h watch time, 3 subscribers. Top: Bobby VanRiper (endless french fries?) 1.3K |
 boeshi_gta6_shark_took_dobbs 1.2K | diego_gta6_lady_rams_car 1.1K. The new channel works.
 
+## Snapshot 2026-11-29 15:58 (NEW channel "GTA CLIP", owner screenshot)
+- bobby_gta6_endless_fries 1.3K | boeshi_gta6_shark_took_dobbs 1.2K | boeshi_gta6_haunted_atv 1.2K
+- brett_gta6_shark_spear_gun 1.1K | diego_gta6_lady_rams_car 1.1K
+- bobby_gta6_plane_tree_glitch 27 (posted 26/11 ~18:00) | brett_gta6_best_driver 8 (posted ~26/11 night)
+- Views are all-or-nothing: either ~1.1-1.3K (pushed by YouTube) or under 30 (not pushed). None reached
+  the payout minimums yet (Brett 2K, Boeshi 3K, Bobby min): the next step is getting one Short past 2-3K.
+
 ## Lessons so far
+- 2026-11-29: the 5 winners all open on a clear in-game DANGER/ABSURD visual (shark, ramming car, ghost ATV,
+  endless fries) with the streamer's face reacting in the first second. The 2 flops open on ordinary driving/flying
+  with a vague first caption ("DRIVER'S LIFE" mis-heard word, "I JUST HIT"): the first frame must show the
+  gag itself. Sharks/animals did 1.1-1.2K twice.
 - 2026-11-26: on the new channel the LAUGH-OUT-LOUD moments win (shark drags his friend away while
   he panics, lady keeps ramming the car, absurd discoveries). Owner: "keep the level high, take the
   clips that make people laugh the most". A clear visual gag + the streamer's panic/laugh > talk or
