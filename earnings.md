@@ -38,3 +38,4 @@ Cross-posts: one row per platform (yt / tiktok / ig in the "short" column), each
 | 2026-11-26 | brett_gta6_shark_spear_gun | brett | manual extra | no | no |
 | 2026-11-26 | brett_gta6_best_driver | brett | manual extra | no | no |
 | 2026-11-27 | boeshi_gta6_haunted_atv | boeshi | manual 17:00 | no | no |
+| 2026-11-29 | brett_gta6_flip_kept_driving | brett | manual 20:00 | no | no |

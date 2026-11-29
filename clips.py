@@ -254,7 +254,10 @@ def kick_transcript(clip):
     segs, _ = ensure_model().transcribe(audio, language="en", vad_filter=True)
     out = [(round(s.start, 1), s.text.strip()) for s in segs if s.text.strip()]
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False)
-    os.remove(audio)
+    try:
+        os.remove(audio)
+    except FileNotFoundError:  # a parallel scan already cleaned it up
+        pass
     return out
 
 
