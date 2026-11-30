@@ -40,6 +40,10 @@ boeshi_gta6_shark_took_dobbs 1.2K | diego_gta6_lady_rams_car 1.1K. The new chann
 - Views are all-or-nothing: either ~1.1-1.3K (pushed by YouTube) or under 30 (not pushed). None reached
   the payout minimums yet (Brett 2K, Boeshi 3K, Bobby min): the next step is getting one Short past 2-3K.
 
+## Snapshot 2026-11-30 10:45 (owner)
+- brett_gta6_flip_kept_driving (16.5 s, posted 29/11 evening) ~1,000 views, 17 likes: best like ratio so far.
+  Short (16 s), cold open on the car flipping, hook "WATCH THE CAR RIGHT NOW". Shorter clip = good sign.
+
 ## Lessons so far
 - 2026-11-29: the 5 winners all open on a clear in-game DANGER/ABSURD visual (shark, ramming car, ghost ATV,
   endless fries) with the streamer's face reacting in the first second. The 2 flops open on ordinary driving/flying

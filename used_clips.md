@@ -38,3 +38,5 @@ so the same moment is never posted twice.
 | 2026-11-26 | brett_gta6_best_driver | twitch_1983418806 | 2.8-25.0 | "I'm the best driver" in GTA 6... @BrettLiftsXP lost it | manual extra (new channel) |
 | 2026-11-27 | boeshi_gta6_haunted_atv | twitch_54893143 | 1.0-27.5 | An empty ATV kept following Boeshi in GTA 6 | manual 17:00 |
 | 2026-11-29 | brett_gta6_flip_kept_driving | unBOObDHYq4 | 5911.0-5927.5 | Full flip in GTA 6... and they just kept driving @BrettLiftsXP | manual 20:00 |
+| 2026-11-30 | boeshi_gta6_tiger_thousand | twitch_4075546131 | 7.9-24.6 | A tiger took $1,000 from Boeshi in GTA 6 | manual 17:00 |
+| 2026-11-30 | brett_gta6_payton_bench | twitch_3508842175 | 5.6-18.8 | @BrettLiftsXP watched Payton bench in GTA 6... 65 lbs | manual 20:00 |

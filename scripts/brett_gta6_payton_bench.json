@@ -1,0 +1,20 @@
+{
+ "slug": "brett_gta6_payton_bench",
+ "campaign": "brett",
+ "source": "twitch_clip",
+ "video_id": "twitch_3508842175",
+ "source_url": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
+ "source_page": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
+ "start": 5.6,
+ "end": 18.8,
+ "title": "@BrettLiftsXP watched Payton bench in GTA 6... 65 lbs",
+ "description": "Payton hit the GTA 6 gym and Brett did the math on the bar. 45 plus 10 plus 10. @BrettLiftsXP live on twitch.tv/brettliftsxp and youtube.com/@BrettLiftsXP",
+ "hashtags": ["gta6", "gtavi", "brettliftsxp", "gym"],
+ "tags": ["brettliftsxp gta 6", "gta 6 gym", "gta 6 funny moments", "brettliftsxp"],
+ "hook_text": "THE GYM BRO\nIS JUDGING HER",
+ "highlight_words": ["65", "ZERO", "STRUGGLING"],
+ "first_comment": "Be honest, how much do YOU bench? 🏋️",
+ "layout": "facecam",
+ "facecam": [0.0, 0.0, 0.29, 0.3],
+ "gameplay": [0.29, 0.05, 0.62, 0.85]
+}
