@@ -40,3 +40,4 @@ so the same moment is never posted twice.
 | 2026-11-29 | brett_gta6_flip_kept_driving | unBOObDHYq4 | 5911.0-5927.5 | Full flip in GTA 6... and they just kept driving @BrettLiftsXP | manual 20:00 |
 | 2026-11-30 | boeshi_gta6_tiger_thousand | twitch_4075546131 | 7.9-24.6 | A tiger took $1,000 from Boeshi in GTA 6 | manual 17:00 |
 | 2026-11-30 | brett_gta6_payton_bench | twitch_3508842175 | 5.6-18.8 | @BrettLiftsXP watched Payton bench in GTA 6... 65 lbs | manual 20:00 |
+| 2026-12-01 | bobby_gta6_dinosaur_gator | twitch_847429836 | 8.5-35.5 | Bobby VanRiper heard a "dinosaur" in GTA 6... so he went to look | manual 20:00 (calendar slot reserved 02/12 20:00, run finished after 20:00) |
