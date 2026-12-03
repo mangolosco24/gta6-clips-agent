@@ -43,3 +43,4 @@ Cross-posts: one row per platform (yt / tiktok / ig in the "short" column), each
 | 2026-11-30 | brett_gta6_payton_bench | brett | manual 20:00 | no | no |
 | 2026-12-01 | bobby_gta6_dinosaur_gator | bobby | manual 20:00 | no | no |
 | 2026-12-01 | boeshi_gta6_swiss_cheese_car | boeshi | manual 23:00 | no | no |
+| 2026-12-03 | bobby_gta6_car_on_car | bobby | manual 17:00 | no | no |
